@@ -1,0 +1,61 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base {
+    archivesName = "black-client-fabric-${project.minecraft_version}"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}
+
+repositories {
+    maven {
+        name = 'Fabric'
+        url = 'https://maven.fabricmc.net/'
+    }
+    maven {
+        name = 'Google Maven Central Mirror'
+        url = 'https://maven-central.storage-download.googleapis.com/maven2/'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+    // Shared core (bundled directly into the mod jar; Gson is already provided by Minecraft)
+    implementation project(':shared')
+}
+
+evaluationDependsOn(':shared')
+
+jar {
+    dependsOn project(':shared').tasks.named('classes')
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
+    from(project(':shared').sourceSets.main.output)
+
+    from(rootProject.file('LICENSE')) {
+        rename { "${it}_blackclient" }
+    }
+}
+
+processResources {
+    def props = [
+        version          : project.version,
+        minecraft_version: project.minecraft_version,
+        loader_version   : project.loader_version,
+        mod_id           : project.mod_id
+    ]
+    inputs.properties(props)
+
+    filesMatching('fabric.mod.json') {
+        expand(props)
+    }
+}

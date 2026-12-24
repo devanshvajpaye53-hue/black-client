@@ -1,0 +1,56 @@
+{
+  "name": "Black Client Obsidian",
+  "version": "1.0.0",
+  "author": "Black Client Contributors",
+  "defaultPreset": "OBSIDIAN",
+  "presets": {
+    "OBSIDIAN": {
+      "displayName": "Obsidian",
+      "background": "#0D0D0F",
+      "surface": "#141418",
+      "card": "#1B1B20",
+      "secondary": "#221C19",
+      "border": "#2E2E35",
+      "accent": "#6B4C35",
+      "accentHover": "#8A6447",
+      "textPrimary": "#ECEAE6",
+      "textMuted": "#9A9791"
+    },
+    "SMOKED_BRONZE": {
+      "displayName": "Smoked Bronze",
+      "background": "#0B0A09",
+      "surface": "#141210",
+      "card": "#1D1916",
+      "secondary": "#2A211B",
+      "border": "#342E2A",
+      "accent": "#9B6B43",
+      "accentHover": "#B88459",
+      "textPrimary": "#F0EBE3",
+      "textMuted": "#A3988C"
+    },
+    "CARBON_ASH": {
+      "displayName": "Carbon Ash",
+      "background": "#0E0E10",
+      "surface": "#161619",
+      "card": "#1F1F24",
+      "secondary": "#262321",
+      "border": "#32323A",
+      "accent": "#7D6B5D",
+      "accentHover": "#9A8574",
+      "textPrimary": "#E8E8EC",
+      "textMuted": "#9696A0"
+    },
+    "VOID_ESPRESSO": {
+      "displayName": "Void Espresso",
+      "background": "#090808",
+      "surface": "#121010",
+      "card": "#1A1615",
+      "secondary": "#251E1B",
+      "border": "#2C2725",
+      "accent": "#5C3D2E",
+      "accentHover": "#7A5340",
+      "textPrimary": "#EAE4DE",
+      "textMuted": "#928882"
+    }
+  }
+}

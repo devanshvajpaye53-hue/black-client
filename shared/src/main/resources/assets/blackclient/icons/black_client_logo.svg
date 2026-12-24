@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19191E"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <linearGradient id="facetLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2926"/>
+      <stop offset="100%" stop-color="#161413"/>
+    </linearGradient>
+    <linearGradient id="facetRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A6447"/>
+      <stop offset="100%" stop-color="#4A3323"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECEAE6"/>
+      <stop offset="100%" stop-color="#B0A89E"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer rounded obsidian badge -->
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="url(#bgGrad)" stroke="#32323A" stroke-width="5"/>
+  <!-- Inner subtle bronze bevel frame -->
+  <rect x="24" y="24" width="208" height="208" rx="38" fill="none" stroke="#6B4C35" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Obsidian monolith shard left facet -->
+  <polygon points="128,42 64,88 64,168 128,214 128,128" fill="url(#facetLeft)" stroke="#3C3734" stroke-width="2"/>
+  <!-- Obsidian monolith shard right bronze-lit facet -->
+  <polygon points="128,42 192,88 192,168 128,214 128,128" fill="url(#facetRight)" stroke="#8A6447" stroke-opacity="0.65" stroke-width="2"/>
+  <!-- Inner cut negative-space diamond -->
+  <polygon points="128,80 162,128 128,176 94,128" fill="#0D0D0F" stroke="#4D3726" stroke-width="2"/>
+  <!-- Crisp razor highlight center bar -->
+  <polygon points="128,96 144,128 128,160 112,128" fill="url(#coreGrad)"/>
+</svg>

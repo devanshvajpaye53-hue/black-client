@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.blackclient.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GuiMixin",
+    "MouseHandlerMixin",
+    "TitleScreenMixin",
+    "ParticleEngineMixin",
+    "LivingEntityRendererMixin",
+    "ChatComponentMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

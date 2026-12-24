@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "Black Client",
+  "description": "Obsidian-grade PvP, visuals, HUD editor, and performance Fabric client.",
+  "authors": [
+    "Black Client Contributors"
+  ],
+  "contact": {
+    "homepage": "https://github.com/blackclient",
+    "sources": "https://github.com/blackclient"
+  },
+  "license": "MIT",
+  "icon": "assets/blackclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.blackclient.mod.BlackClientMod"
+    ]
+  },
+  "mixins": [
+    "blackclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
